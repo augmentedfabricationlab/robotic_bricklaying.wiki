@@ -7,19 +7,14 @@
 * [Docker Desktop](https://www.docker.com/products/docker-desktop)
 * potentially: [Microsoft Visual C++](https://www.scivision.dev/python-windows-visual-c-14-required/)
 
-## Dependencies
-
-* [UR Fabrication Control](https://github.com/augmentedfabricationlab/ur_fabrication_control)
-* [Mobile Robot Control](https://github.com/augmentedfabricationlab/mobile_robot_control)
-
 ## Installation
 
 ### 1. Cloning and installing the repositories
 
 Open Github Desktop and clone the following repositories into your workspace folder:
 
-* [this repository](https://github.com/augmentedfabricationlab/ur_fabrication_control) and
-* [assembly_information_model](https://github.com/augmentedfabricationlab/mobile_robot_control)
+* [ur_fabrication_control](https://github.com/augmentedfabricationlab/ur_fabrication_control) and
+* [mobile_robot_control](https://github.com/augmentedfabricationlab/mobile_robot_control)
 
 !!! In the GitHub Desktop, change the current branch to "compas2" for both repositories.
 
